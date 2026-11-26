@@ -113,6 +113,112 @@ input:focus-visible {
   text-decoration: none;
 }
 
+/* ---------- HOME ---------- */
+
+.home-pagina {
+  padding: var(--space-md);
+}
+
+.welkom {
+  margin: 0 0 var(--space-md);
+}
+
+.sectie-titel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.sectie-titel img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* Gekleurde blokken hebben altijd donkere tekst, zo blijft het leesbaar */
+.info-blok {
+  padding: var(--space-lg);
+  border-radius: 0.75rem;
+  background-color: var(--blauw);
+  color: var(--donker);
+  text-align: center;
+}
+
+.info-blok a {
+  font-weight: var(--font-weight-bold);
+  color: inherit;
+}
+
+/* Nieuws naast elkaar, je swipet zijwaarts
+   https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-snap-type */
+.nieuws-rij {
+  display: flex;
+  gap: var(--space-md);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: var(--space-md);
+  /* Scrollbalk altijd zichtbaar
+     https://developer.mozilla.org/en-US/docs/Web/CSS/scrollbar-color */
+  scrollbar-color: var(--color-primary) transparent;
+}
+
+/* Voor Safari: zo blijft de scrollbalk ook daar zichtbaar
+   https://developer.mozilla.org/en-US/docs/Web/CSS/::-webkit-scrollbar */
+.nieuws-rij::-webkit-scrollbar {
+  height: 8px;
+}
+
+.nieuws-rij::-webkit-scrollbar-thumb {
+  background-color: var(--color-primary);
+  border-radius: 4px;
+}
+
+.nieuws-kaart {
+  flex: 0 0 85%;
+  scroll-snap-align: start;
+  padding: var(--space-md);
+  border-radius: 0.75rem;
+  color: var(--donker);
+}
+
+.nieuws-kaart.geel {
+  background-color: var(--geel);
+}
+
+.nieuws-kaart.paars {
+  background-color: var(--paars);
+}
+
+.nieuws-kaart.groen {
+  background-color: var(--groen);
+}
+
+.kaart-top {
+  margin: 0;
+}
+
+.label {
+  display: inline-block;
+  padding: 0 var(--space-sm);
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  font-size: var(--font-size-micro);
+}
+
+.nieuws-kaart h4 {
+  margin: 0 0 var(--space-sm);
+}
+
+.nieuws-kaart img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.nieuws-kaart p:last-child {
+  margin-bottom: 0;
+}
+
 footer .uit {
   cursor: default;
 }
