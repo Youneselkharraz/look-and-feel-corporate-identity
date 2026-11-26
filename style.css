@@ -336,6 +336,7 @@ input:focus-visible {
   font-size: var(--font-size-body);
 }
 
+/* ---------- COLLECTIE ---------- */
 
 .collectie-pagina {
   display: grid;
