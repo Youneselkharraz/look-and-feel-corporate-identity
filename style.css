@@ -1,0 +1,83 @@
+/* =========================================================
+   Eigen CSS voor de Veldverkenner.
+   De basis (kleuren, font, lettergroottes, spacing, .button)
+   komt uit de styleguide. Hier gebruik ik die variabelen met var().
+   https://developer.mozilla.org/en-US/docs/Web/CSS/var
+   ========================================================= */
+
+/* Alleen kleuren die NIET in de styleguide staan
+   https://developer.mozilla.org/en-US/docs/Web/CSS/--* */
+:root {
+  --groen-donker: #556b52;
+  --donker: #3f2a14;
+  --blauw: #c8e9fb;
+  --geel: #f7d38c;
+  --paars: #d6cce6;
+  --groen: #aecea7;
+}
+
+/* https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing */
+* {
+  box-sizing: border-box;
+}
+
+/* Achtergrond, tekstkleur en font komen uit de styleguide */
+body {
+  margin: 0;
+}
+
+/* De app is minstens één scherm hoog. De hele pagina scrolt
+   (niet een los vak), zo kun je met Tab en pijltjes overal bij.
+   https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.app main {
+  flex: 1;
+}
+
+/* Lettergroottes uit de styleguide */
+h1 {
+  font-size: var(--font-size-h1);
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+}
+
+h3,
+h4 {
+  font-size: var(--font-size-h3);
+}
+
+/* Duidelijke rand als je met Tab door de pagina gaat
+   https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--groen-donker);
+  outline-offset: 2px;
+}
+
+/* Een vak dat zijwaarts scrolt kun je met Tab kiezen (tabindex="0"),
+   daarna scroll je met de pijltjes. Ook dat vak krijgt een focusrand.
+   https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex */
+.nieuws-rij:focus-visible {
+  outline: 3px solid var(--groen-donker);
+  outline-offset: 2px;
+}
+
+/* Tekst die je niet ziet, maar een schermlezer wel voorleest
+   https://developer.mozilla.org/en-US/docs/Web/CSS/clip-path */
+.verborgen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
