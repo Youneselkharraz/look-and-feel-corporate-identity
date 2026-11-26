@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Home – Bloemenveld Frankendael</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://mikahartono007.github.io/look-and-feel-styleguide/styleguide.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ===== KOP ===== -->
+        <header class="kop">
+            <h1>Home</h1>
+        </header>
+
+
+        <!-- ===== HOME ===== -->
+        <main class="home-pagina">
+
+            <h2 class="welkom">Welkom</h2>
+
+            <!-- Collectie -->
+            <section>
+                <h3 class="sectie-titel">
+                    <img src="icons/flower_normal.svg" alt="">
+                    Bloemenveld collectie
+                </h3>
+
+                <p class="info-blok">
+                    Je hebt nog niks gespaard.
+                    Start de <a href="veld.html">Veldverkenner</a> om meer te weten te komen
+                    over wat er groeit en je collectie aan te vullen.
+                </p>
+            </section>
+
+            <!-- Nieuws -->
+            <section>
+                <h3 class="sectie-titel">
+                    <img src="icons/news_normal.svg" alt="">
+                    Veld Nieuws
+                </h3>
+
+                <!-- 3 planten naast elkaar, je scrolt zijwaarts.
+                     tabindex="0" zodat je het vak ook met Tab en pijltjes kunt scrollen -->
+                <div class="nieuws-rij" tabindex="0">
+
+                    <article class="nieuws-kaart geel">
+                        <h4>Teunisbloem</h4>
+                        <img src="assets/planten/teunisbloem.jpg" alt="Teunisbloem">
+                    </article>
+
+                    <article class="nieuws-kaart paars">
+                        <h4>Duizendblad</h4>
+                        <img src="assets/planten/duizendblad.jpg" alt="Duizendblad">
+                    </article>
+
+                    <article class="nieuws-kaart groen">
+                        <h4>Darwin zuurbes</h4>
+                        <img src="assets/planten/darwin-zuurbes.jpg" alt="Darwin zuurbes">
+                    </article>
+
+                </div>
+            </section>
+
+        </main>
+
+
+        <!-- ===== NAVIGATIE ===== -->
+        <footer>
+            <nav>
+            <ul class="footer-ul">
+                <li>
+                    <a href="index.html" class="actief">
+                        <img src="icons/home_active.svg" alt="">
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="veld.html">
+                        <img src="icons/map_normal.svg" alt="">
+                        <span>Veldverkenner</span>
+                    </a>
+                </li>
+                <li>
+                    <!-- Nieuws werkt nog niet: geen link, dus niet klikbaar -->
+                    <span class="uit">
+                        <img src="icons/news_normal.svg" alt="">
+                        <span>Nieuws</span>
+                    </span>
+                </li>
+                <li>
+                    <a href="collectie.html">
+                        <img src="icons/flower_normal.svg" alt="">
+                        <span>Collectie</span>
+                    </a>
+                </li>
+            </ul>
+            </nav>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
