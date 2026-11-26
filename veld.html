@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Veldverkenner – Bloemenveld Frankendael</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://mikahartono007.github.io/look-and-feel-styleguide/styleguide.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ===== KOP ===== -->
+        <header class="kop">
+            <h1>Veldverkenner 0/14</h1>
+        </header>
+
+
+        <!-- ===== KAART (staand, je scrolt naar beneden) ===== -->
+        <main class="veld-pagina">
+
+            <img class="kaart" src="assets/bloemenveld-staand.jpg" alt="Kaart van het bloemenveld">
+
+            <!-- Ronde knoppen linksonder op de kaart -->
+            <div class="kaart-knoppen">
+                <a href="#zones" class="rond-knop zones">Zones</a>
+                <a href="#uitleg" class="rond-knop uitleg">Uitleg</a>
+            </div>
+
+        </main>
+
+
+        <!-- ===== NAVIGATIE ===== -->
+        <footer>
+            <nav>
+            <ul class="footer-ul">
+                <li>
+                    <a href="index.html">
+                        <img src="icons/home_normal.svg" alt="">
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="veld.html" class="actief">
+                        <img src="icons/map_active.svg" alt="">
+                        <span>Veldverkenner</span>
+                    </a>
+                </li>
+                <li>
+                    <!-- Nieuws werkt nog niet: geen link, dus niet klikbaar -->
+                    <span class="uit">
+                        <img src="icons/news_normal.svg" alt="">
+                        <span>Nieuws</span>
+                    </span>
+                </li>
+                <li>
+                    <a href="collectie.html">
+                        <img src="icons/flower_normal.svg" alt="">
+                        <span>Collectie</span>
+                    </a>
+                </li>
+            </ul>
+            </nav>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
