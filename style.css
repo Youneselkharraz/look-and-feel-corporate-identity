@@ -336,6 +336,47 @@ input:focus-visible {
   font-size: var(--font-size-body);
 }
 
+
+.collectie-pagina {
+  display: grid;
+  gap: var(--space-sm);
+  align-content: start;
+  padding: var(--space-md);
+}
+
+/* Plantenkaarten: altijd 2 naast elkaar
+   https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns */
+.planten-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+/* Beige kaart met de naam bovenaan en de foto eronder */
+.plant-kaart {
+  display: grid;
+  gap: var(--space-sm);
+  padding: var(--space-sm);
+  border-radius: 0.75rem;
+  background-color: var(--bg-surface);
+  color: var(--donker);
+  text-align: center;
+}
+
+.plant-kaart h2,
+.plant-kaart h4 {
+  margin: 0;
+  font-size: var(--font-size-body);
+}
+
+.plant-kaart img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  background-color: var(--bg-page);
+}
+
 footer .uit {
   cursor: default;
 }
