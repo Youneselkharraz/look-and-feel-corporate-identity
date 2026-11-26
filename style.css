@@ -81,3 +81,49 @@ input:focus-visible {
   white-space: nowrap;
 }
 
+/* ---------- KOP ---------- */
+
+/* Kop en navigatie zijn altijd wit met donkere tekst (ook in dark mode) */
+/* Kop blijft bovenaan staan: https://developer.mozilla.org/en-US/docs/Web/CSS/position#sticky */
+.kop {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: white;
+  color: var(--donker);
+  padding: var(--space-xl) var(--space-md) var(--space-md);
+  text-align: center;
+}
+
+.kop h1 {
+  margin: 0;
+}
+
+/* Kop met terug-link links en titel in het midden
+   https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns */
+.kop-terug {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.terug {
+  justify-self: start;
+  color: var(--donker);
+  text-decoration: none;
+}
+
+footer .uit {
+  cursor: default;
+}
+
+/* ---------- GROTE SCHERMEN ----------
+   Op een laptop blijft de app smal, net als een telefoon
+   https://developer.mozilla.org/en-US/docs/Web/CSS/@media */
+@media (min-width: 40rem) {
+  .app {
+    max-width: 28rem;
+    margin-inline: auto;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  }
+}
