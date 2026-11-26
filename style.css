@@ -273,6 +273,69 @@ input:focus-visible {
   content: "?" / "";
 }
 
+/* ---------- NIEUWS ---------- */
+
+.nieuws-pagina {
+  padding: var(--space-md);
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+/* De knoppen gebruiken .button uit de styleguide,
+   de gekozen knop krijgt de accentkleur */
+.filter {
+  margin-top: 0;
+}
+
+.filter.actief {
+  background-color: var(--color-accent);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Rand en achtergrond van het invoerveld komen uit de styleguide */
+.zoekbalk input {
+  width: 100%;
+  margin: var(--space-lg) 0;
+  padding: var(--space-sm) var(--space-md);
+  border: 2px solid;
+  border-radius: 2rem;
+  color: inherit;
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+}
+
+/* Foto links, tekst rechts
+   https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout */
+.bericht {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: var(--space-md);
+  align-items: start;
+  padding-block: var(--space-md);
+  border-bottom: 1px solid currentColor;
+}
+
+.bericht img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  background-color: var(--bg-surface);
+}
+
+.bericht .label {
+  margin: 0;
+}
+
+.bericht h2 {
+  margin: var(--space-sm) 0 0;
+  font-size: var(--font-size-body);
+}
+
 footer .uit {
   cursor: default;
 }
