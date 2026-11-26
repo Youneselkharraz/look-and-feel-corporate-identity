@@ -219,6 +219,60 @@ input:focus-visible {
   margin-bottom: 0;
 }
 
+/* ---------- VELDVERKENNER ---------- */
+
+/* De kaart staat rechtop en is zo breed als het scherm */
+.kaart {
+  display: block;
+  width: 100%;
+}
+
+/* Knoppen blijven linksonder staan terwijl je scrolt
+   https://developer.mozilla.org/en-US/docs/Web/CSS/position#sticky */
+.kaart-knoppen {
+  position: sticky;
+  bottom: 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  width: max-content;
+  margin-top: -9rem;
+  margin-bottom: var(--space-md);
+  padding-left: var(--space-md);
+}
+
+.rond-knop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  color: var(--donker);
+  font-size: var(--font-size-micro);
+  font-weight: var(--font-weight-bold);
+  text-decoration: none;
+}
+
+/* Het icoon komt uit CSS. Na de "/" staat lege alt-tekst,
+   zo leest een schermlezer alleen "Zones" of "Uitleg" voor.
+   https://developer.mozilla.org/en-US/docs/Web/CSS/content#alternative_text_string_counter */
+.rond-knop::before {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.zones::before {
+  content: "☰" / "";
+}
+
+.uitleg::before {
+  content: "?" / "";
+}
+
 footer .uit {
   cursor: default;
 }
