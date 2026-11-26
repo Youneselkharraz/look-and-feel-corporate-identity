@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Nieuws – Bloemenveld Frankendael</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://mikahartono007.github.io/look-and-feel-styleguide/styleguide.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ===== KOP ===== -->
+        <header class="kop kop-terug">
+            <a href="index.html" class="terug">← Terug</a>
+            <h1>Veld nieuws</h1>
+        </header>
+
+
+        <!-- ===== NIEUWS ===== -->
+        <main class="nieuws-pagina">
+
+            <!-- Filters (doen nog niks, alleen het uiterlijk) -->
+            <div class="filters">
+                <button type="button" class="button filter actief">Laatste</button>
+                <button type="button" class="button filter">In de bloei</button>
+                <button type="button" class="button filter">Na de bloei</button>
+            </div>
+
+            <!-- Zoekbalk -->
+            <div class="zoekbalk">
+                <label for="zoek" class="verborgen">Zoek in het nieuws</label>
+                <input type="search" id="zoek" name="zoek" placeholder="Zoeken">
+            </div>
+
+            <!-- Berichten -->
+            <article class="bericht">
+                <img src="assets/planten/duizendblad.jpg" alt="Duizendblad">
+                <div>
+                    <p class="label">Bloemenveld</p>
+                    <h2>Laatste kans om de na bloei van de duizendblad te zien.</h2>
+                </div>
+            </article>
+
+            <article class="bericht">
+                <img src="assets/planten/teunisbloem.jpg" alt="Teunisbloem">
+                <div>
+                    <p class="label">Bloemenveld</p>
+                    <h2>De zadenknoppen van de teunisbloem zijn nu goed te zien</h2>
+                </div>
+            </article>
+
+            <article class="bericht">
+                <img src="assets/planten/colakruid.jpg" alt="Colakruid">
+                <div>
+                    <p class="label">Bloemenveld</p>
+                    <h2>Cola citroenkruid wordt binnenkort vervangen</h2>
+                </div>
+            </article>
+
+            <article class="bericht">
+                <img src="assets/planten/darwin-zuurbes.jpg" alt="Zuurbes">
+                <div>
+                    <p class="label">Interactieve kaart</p>
+                    <h2>Nieuwe plant bij voedseleiland 1</h2>
+                </div>
+            </article>
+
+        </main>
+
+
+        <!-- ===== NAVIGATIE ===== -->
+        <footer>
+            <nav>
+            <ul class="footer-ul">
+                <li>
+                    <a href="index.html">
+                        <img src="icons/home_normal.svg" alt="">
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="veld.html">
+                        <img src="icons/map_normal.svg" alt="">
+                        <span>Veldverkenner</span>
+                    </a>
+                </li>
+                <li>
+                    <!-- Nieuws werkt nog niet: geen link, dus niet klikbaar -->
+                    <span class="uit">
+                        <img src="icons/news_normal.svg" alt="">
+                        <span>Nieuws</span>
+                    </span>
+                </li>
+                <li>
+                    <a href="collectie.html">
+                        <img src="icons/flower_normal.svg" alt="">
+                        <span>Collectie</span>
+                    </a>
+                </li>
+            </ul>
+            </nav>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
